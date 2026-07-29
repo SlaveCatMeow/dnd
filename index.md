@@ -1,5 +1,8 @@
 ---
+dg-publish: true
+dg-home: true
 tags:
+  - gardenEntry
   - obsidian
   - боги
   - гардоры
