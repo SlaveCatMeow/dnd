@@ -1,6 +1,6 @@
 # Мир D&D
 
-tags: #index #dnd #лор
+tags: #лор
 
 Главная карта хранилища для Obsidian.
 
